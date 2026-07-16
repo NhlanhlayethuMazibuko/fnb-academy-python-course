@@ -1,0 +1,22 @@
+#Tracking individual letters
+#name = "Python"
+
+#print(name[0])
+#print(name[-1])
+#print(name[2])
+
+#town = "    Johannesburg   "
+
+#print(town.upper())
+#print(town.lower())
+#print(town.strip())
+#print(town.replace("Johannesburg", "Cape Town"))
+#print(town.title())
+
+# Creating a professional system email generator
+
+first = input("Enter your first name: ").strip()
+last = input("Enter your last name: ").strip()
+
+username = f"{first[0]}{last}"
+print(f"Your email is: {username.lower()}@university.co.za")
