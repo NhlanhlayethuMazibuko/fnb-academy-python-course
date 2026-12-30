@@ -48,3 +48,10 @@ Through this course, I gained experience with:
 **Nhlanhlayethu Mazibuko**
 
 Python Developer in Training
+
+## Screenshots
+
+**Output of the practical tasks for units 1, 2, 4 and 5**
+
+![Output of the practical tasks for units 1, 2, 4 and 5](screenshots/run-output.png)
+
